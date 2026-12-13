@@ -30,6 +30,11 @@ updates:
       - dependency-name: "vitest"
         update-types:
           - "version-update:semver-major"
+      # @msw/cloudflare 0.2.0 requires msw >=3; this repo pins msw 2.15.0.
+      # Remove this once msw is upgraded to 3.x.
+      - dependency-name: "@msw/cloudflare"
+        versions:
+          - ">=0.2.0"
 
   - package-ecosystem: "github-actions"
     directory: "/"
