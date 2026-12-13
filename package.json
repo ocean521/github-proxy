@@ -13,7 +13,7 @@
   "devDependencies": {
     "@cloudflare/vitest-plugin": "1.11.1",
     "@msw/cloudflare": "0.1.0",
-    "msw": "2.15.0",
+    "msw": "3.0.10",
     "vitest": "4.1.12",
     "wrangler": "4.172.1"
   }
