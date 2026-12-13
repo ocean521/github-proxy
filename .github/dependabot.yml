@@ -35,6 +35,11 @@ updates:
       - dependency-name: "@msw/cloudflare"
         versions:
           - ">=0.2.0"
+      # msw stays on 2.x until it is upgraded together with
+      # @msw/cloudflare 0.2.0. Remove both rules at that point.
+      - dependency-name: "msw"
+        update-types:
+          - "version-update:semver-major"
 
   - package-ecosystem: "github-actions"
     directory: "/"
