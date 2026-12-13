@@ -10,3 +10,7 @@ name = "github-proxy"
 
 [env.staging]
 name = "github-proxy-issue3-staging"
+
+# Required by `wrangler preview`, which Workers Builds runs for
+# non-production branches. The block can be empty.
+[previews]

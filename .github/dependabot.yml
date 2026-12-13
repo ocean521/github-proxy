@@ -8,9 +8,6 @@ updates:
       timezone: "Asia/Shanghai"
     rebase-strategy: "auto"
     open-pull-requests-limit: 20
-    labels:
-      - "dependencies"
-      - "automerge"
     groups:
       vitest-stack:
         patterns:
@@ -42,9 +39,6 @@ updates:
       timezone: "Asia/Shanghai"
     rebase-strategy: "auto"
     open-pull-requests-limit: 20
-    labels:
-      - "dependencies"
-      - "automerge"
     groups:
       github-actions:
         patterns:
