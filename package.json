@@ -15,6 +15,6 @@
     "@msw/cloudflare": "0.1.0",
     "msw": "2.15.0",
     "vitest": "4.1.12",
-    "wrangler": "4.173.1"
+    "wrangler": "4.175.0"
   }
 }
